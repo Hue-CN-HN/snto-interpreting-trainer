@@ -43,7 +43,7 @@ npm run export:feishu  # 从 src/data.ts 重新生成飞书导入文档
 
 - GitHub 仓库：https://github.com/Hue-CN-HN/snto-interpreting-trainer （公开）。
 - 手机安装/访问链接：https://hue-cn-hn.github.io/snto-interpreting-trainer/
-- 飞书文档：待创建；导入源为 `docs/feishu-handoff.md`，内含完整中英文内容、术语表和简短维护记录。
+- 飞书文档：https://my.feishu.cn/wiki/CnzrwNZU8iALe2kzELscwnQdnpc ；导入源为 `docs/feishu-handoff.md`，内含完整中英文内容、术语表和简短维护记录。
 - 发布：`main` 分支推送触发 `.github/workflows/deploy.yml`，由 GitHub Actions 部署 Pages。
 - 手机安装：Android 用 Chrome 菜单“安装应用/添加到主屏幕”；iPhone 用 Safari“分享 → 添加到主屏幕”。
 
@@ -51,14 +51,15 @@ npm run export:feishu  # 从 src/data.ts 重新生成飞书导入文档
 
 - `npm run build`：通过；生成 Service Worker、Web App Manifest 和离线预缓存。
 - `npm run lint`：既有模板组件有 8 个错误（7 个 Fast Refresh 导出规则、1 个 `sidebar.tsx` 渲染纯度规则）；应用自有文件未报错。
-- 尚未完成：GitHub/飞书登录、远端发布、手机浏览器实测。
+- GitHub 源码与飞书在线文档已完成；Pages 已启用 GitHub Actions。线上部署与手机浏览器实测待完成。
 
 ## 最近变更（最多 5 条）
 
 - 2026-12-07：建立 AI 交接约束、飞书导出生成器及 GitHub Pages 自动发布配置。
+- 2026-12-07：源码推送 GitHub，完整译文导入飞书，启用 Pages 的 Actions 发布源。
 
 ## 待办/已知问题（最多 8 条）
 
-- 完成 GitHub 与飞书登录后创建远端资源，并把本文件中的“待创建/待发布”替换为真实链接。
+- 确认最新 Actions 部署成功及公开链接可访问；若失败，先查看运行日志再修复。
 - 发布后分别验证 Android 与 iPhone 的安装入口、离线重开和英文发音；发音音色取决于系统。
 - 既有 UI 模板 lint 错误未修复，与本应用主流程无关。

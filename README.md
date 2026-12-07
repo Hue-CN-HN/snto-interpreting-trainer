@@ -2,6 +2,9 @@
 
 铝模参观现场的中文到英文练习 PWA，包含 38 个三版英文句子和 40 个术语。无需后端，练习进度与不熟标记仅保存在当前浏览器。
 
+- 手机访问/安装：https://hue-cn-hn.github.io/snto-interpreting-trainer/
+- 飞书翻译与维护记录：https://my.feishu.cn/wiki/CnzrwNZU8iALe2kzELscwnQdnpc
+
 ## 本地开发
 
 要求 Node.js 20+。
