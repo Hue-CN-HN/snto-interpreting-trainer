@@ -51,7 +51,8 @@ npm run export:feishu  # 从 src/data.ts 重新生成飞书导入文档
 
 - `npm run build`：通过；生成 Service Worker、Web App Manifest 和离线预缓存。
 - `npm run lint`：既有模板组件有 8 个错误（7 个 Fast Refresh 导出规则、1 个 `sidebar.tsx` 渲染纯度规则）；应用自有文件未报错。
-- GitHub 源码与飞书在线文档已完成；Pages 已启用 GitHub Actions。线上部署与手机浏览器实测待完成。
+- GitHub 源码、飞书在线文档和 Pages 公开部署均已完成；首页、Manifest、Service Worker 已在线核验。
+- 本地已验证三版答案、不熟标记、词汇练习和进度恢复；移动布局正常，真实手机触控/安装仍待用户复核。
 
 ## 最近变更（最多 5 条）
 
@@ -60,6 +61,5 @@ npm run export:feishu  # 从 src/data.ts 重新生成飞书导入文档
 
 ## 待办/已知问题（最多 8 条）
 
-- 确认最新 Actions 部署成功及公开链接可访问；若失败，先查看运行日志再修复。
-- 发布后分别验证 Android 与 iPhone 的安装入口、离线重开和英文发音；发音音色取决于系统。
+- 在真实 Android 与 iPhone 上复核安装入口、触控、离线重开和英文发音；发音音色取决于系统。
 - 既有 UI 模板 lint 错误未修复，与本应用主流程无关。

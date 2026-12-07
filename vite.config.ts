@@ -15,6 +15,7 @@ export default defineConfig({
         name: '现场口译训练',
         short_name: '口译训练',
         description: '铝模参观现场口译句子与术语训练',
+        lang: 'zh-CN',
         theme_color: '#f8f8f8',
         background_color: '#f8f8f8',
         display: 'standalone',
